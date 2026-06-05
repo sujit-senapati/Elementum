@@ -1,16 +1,55 @@
-# React + Vite
+# Elementum
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite landing page built with Tailwind CSS, React Router, and a responsive navigation menu.
 
-Currently, two official plugins are available:
+## Project overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Elementum is a single-page marketing site with:
+- Hero, Features, Services, and Testimonials sections
+- Responsive desktop and mobile navigation with an overlay menu
+- Footer with newsletter CTA and site links
+- Tailwind CSS styling and modern React component layout
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- Tailwind CSS 4
+- React Router DOM
+- ESLint
+- Lucide React icons
+- React Icons
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in the console to preview the app.
+
+## Available scripts
+
+- `npm run dev` - start Vite development server
+- `npm run build` - build the production bundle
+- `npm run preview` - preview the production build locally
+- `npm run lint` - run ESLint across source files
+
+## Project structure
+
+- `src/App.jsx` – main application entry and route container
+- `src/components/` – global layout components like `Navbar`, `Footer`, and `Homepage`
+- `src/sections/` – page sections such as `Hero`, `Features`, `Services`, and `Testimonials`
+- `src/assets/` – images and static assets
+
+## Notes
+
+This repository is configured as a Vite React app with ESLint enabled for maintaining code quality and consistent styling.
